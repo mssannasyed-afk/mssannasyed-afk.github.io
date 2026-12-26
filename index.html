@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanna Syed | Product Manager</title>
+<meta name="description" content="Product Manager with 9+ years of experience, 4+ at J.P. Morgan. Case studies in trade settlement, workflow automation and AI, with demos you can use.">
+<link rel="canonical" href="https://mssannasyed-afk.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mssannasyed-afk.github.io/">
+<meta property="og:title" content="Sanna Syed | Product Manager">
+<meta property="og:description" content="I turn what people need into products they use. Case studies with demos you can try.">
+<meta property="og:image" content="https://mssannasyed-afk.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f35ff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f35ff'/%3E%3Cpath d='M6 7h9v8H6zM17 17h9v8h-9z' fill='%23fff'/%3E%3Cpath d='M17 7h9v8h-9zM6 17h9v8H6z' fill='%23d3ff4a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;700;800&family=Funnel+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top">Sanna Syed</a>
+  <nav aria-label="Main">
+    <a href="#settlement">Trade settlement</a>
+    <a href="#automation">Workflow automation</a>
+    <a href="#ai">AI</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#match">Check my fit</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn small lime" href="Sanna_Syed_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  <i class="progress" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Sanna Syed</h1>
+    <div class="hero-side">
+      <p class="lead"><b>Product Manager.</b> I take critical work that runs on old platforms and shared inboxes, and move it to products people can trust, without breaking what already works.</p>
+      <p class="actions">
+        <a class="btn lime" href="#settlement">Try my work</a>
+        <a class="btn line" href="Sanna_Syed_Resume.pdf" target="_blank" rel="noopener">Read my résumé</a>
+      </p>
+    </div>
+  </div>
+  <div class="stage">
+    <canvas id="flow" role="img" aria-label="Animation: scattered needs from users, operations and business are sorted and assembled into one finished product after another."></canvas>
+    <span class="tag left">What people need</span>
+    <span class="tag right" id="prodName">Settlement platform</span>
+  </div>
+  <ol class="steps" id="steps">
+    <li>Listen to users and operations</li><li>Define the problem</li><li>Prioritize what matters</li><li class="on">Build with technology</li><li>Launch and measure</li>
+  </ol>
+</section>
+
+<section class="figures" aria-label="Key figures">
+  <div><b>9+</b><span>years across product, business analysis and software engineering</span></div>
+  <div><b>3,000+</b><span>users on the workflow platform I worked on as Product Owner</span></div>
+  <div><b>4M+</b><span>emails a year, about 11,000 a day, that the platform turns into tracked work</span></div>
+  <div><b>2,400×</b><span>faster file checks: 2 hours down to 3 seconds with a tool I built</span></div>
+</section>
+
+<section class="band readers">
+  <h2>What do you need to know?</h2>
+  <div class="seg" role="tablist" aria-label="Choose who is reading">
+    <button role="tab" id="r0" aria-controls="readerPanel" aria-selected="true">I'm a recruiter</button>
+    <button role="tab" id="r1" aria-controls="readerPanel" aria-selected="false" tabindex="-1">I'm a hiring manager</button>
+    <button role="tab" id="r2" aria-controls="readerPanel" aria-selected="false" tabindex="-1">I'm a tech lead</button>
+  </div>
+  <div id="readerPanel" role="tabpanel" aria-labelledby="r0" tabindex="0"></div>
+</section>
+
+<section class="band deep case" id="settlement">
+  <div class="case-head">
+    <h2>Replacing the <span class="keep">decades-old</span> system that settles US trades</h2>
+    <p class="big">When a large investor buys shares, someone has to make sure the shares and the cash change hands correctly. That is settlement. J.P. Morgan does it for institutional clients, and I work on moving it from an old mainframe to modern applications.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Built at</dt><dd class="logo-dd"><img src="jpmorgan.svg" alt="J.P. Morgan" width="150" height="31"></dd></div>
+    <div><dt>Project</dt><dd>US Custody Settlement Transformation</dd></div>
+    <div><dt>My role</dt><dd>AVP, Product Development. I lead the reference data and legacy control scope, alongside other product managers</dd></div>
+    <div><dt>When</dt><dd>Jul 2025 to present</dd></div>
+  </dl>
+
+  <div class="journey">
+    <div class="j-head">
+      <h3>Follow one trade</h3>
+      <button class="btn small lime" id="jPlay">Play the journey</button>
+    </div>
+    <div class="j-steps" id="jSteps" role="group" aria-label="Steps of a trade"></div>
+    <div class="j-body">
+      <div id="jText" aria-live="polite"></div>
+      <div class="ticket" id="ticket"></div>
+    </div>
+  </div>
+
+  <h3 class="mid">What I did, step by step</h3>
+  <ol class="did">
+    <li><b>Understood the old system</b>Studied how old checks and data fields are used today, and why they exist.</li>
+    <li><b>Decided what should move</b>Chose what to keep, redesign or retire, with the business need as the test.</li>
+    <li><b>Agreed the scope</b>Wrote the BRDs and PRDs, and signed them off jointly with the product lead and tech lead.</li>
+    <li><b>Moved it in stages</b>Led 18 migrations, owning the scope, the order, the risk and go-live readiness.</li>
+    <li><b>Checked nothing broke</b>Compared results before and after the moves.</li>
+  </ol>
+
+  <div class="mig">
+    <div class="mig-text">
+      <h3>Legacy mainframe to strategic platform</h3>
+      <p>The number to protect is straight-through processing (STP): the share of trades that settle with nobody touching them. In a migration, success is that line staying flat. Testing confirmed that no broker and no required check was lost.</p>
+      <label for="mig">Migrations completed: <output id="migN" for="mig">18</output> of 18</label>
+      <input type="range" id="mig" min="0" max="18" value="18">
+      <button class="btn small lime" id="migPlay">Play from the start</button>
+    </div>
+    <div class="mig-pic">
+      <div class="slab old"><span>Legacy mainframe</span><div id="oldTiles" class="tiles"></div></div>
+      <div class="slab new"><span>Strategic platform</span><div id="newTiles" class="tiles"></div></div>
+      <div class="stp"><span>STP</span><div class="stp-line"><i id="stpDot"></i></div><span>Same level as before</span></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3>How I decided what should move</h3>
+      <p>Copying everything would carry decades of clutter into a new platform. So I put three questions to the data before deciding:</p>
+      <ul class="ask">
+        <li><b>How is it used today?</b> Who relies on it, and in which step.</li>
+        <li><b>Why does it exist?</b> A real business need, or something left over from the past.</li>
+        <li><b>Will it matter in future?</b> If not, it should not shape the new platform.</li>
+      </ul>
+      <p>I also worked out which old settlement checks the new platform needs, such as amount tolerance, collateral, sensitive trades and auto-redelivery.</p>
+    </div>
+    <div class="decide">
+      <h3>Now you decide</h3>
+      <p>Change the answers for a data field and see what I would do.</p>
+      <div class="q"><span id="q0">Is it used today?</span><button aria-describedby="q0" data-q="0" aria-pressed="true">Yes</button></div>
+      <div class="q"><span id="q1">Has the business confirmed it needs it?</span><button aria-describedby="q1" data-q="1" aria-pressed="false">No</button></div>
+      <div class="q"><span id="q2">Will it matter in future?</span><button aria-describedby="q2" data-q="2" aria-pressed="true">Yes</button></div>
+      <p class="verdict" id="verdict" role="status"></p>
+      <p class="fine">Simplified, for illustration.</p>
+    </div>
+  </div>
+
+  <h3 class="mid">What changed</h3>
+  <ul class="results">
+    <li><b>Earlier checks</b>Broker details are checked as soon as an instruction arrives, so the team goes back to clients less often.</li>
+    <li><b>No disruption</b>STP held at the level it was before the migrations.</li>
+    <li><b>A cleaner platform</b>Only data with a confirmed business use was moved.</li>
+    <li><b>A risk made visible</b>I showed leadership how missing security data could delay cash posting and reporting, and separated urgent fixes from the longer clean-up.</li>
+  </ul>
+</section>
+
+<section class="band case" id="automation">
+  <div class="case-head">
+    <h2>Turning 4 million emails a year into automated workflows</h2>
+    <p class="big">Teams that look after business loans used to run their work from shared Outlook mailboxes. This platform turns each email into a tracked task with a deadline.</p>
+  </div>
+  <dl class="facts">
+    <div><dt>Built at</dt><dd class="logo-dd"><img src="jpmorgan.svg" alt="J.P. Morgan" width="150" height="31"></dd></div>
+    <div><dt>Product</dt><dd>Aurora, a Workflow-as-a-Service platform for Commercial Banking</dd></div>
+    <div><dt>My role</dt><dd>Product Owner</dd></div>
+    <div><dt>When</dt><dd>Oct 2022 to Jun 2025</dd></div>
+  </dl>
+
+  <div class="tree">
+    <div class="t-top"><b>Aurora</b>The platform where workflows are designed and run</div>
+    <div class="t-mid"><b>WorkAssist</b>One of its biggest workflows, and one I delivered: a shared way to receive, work and answer email requests</div>
+    <ul><li>Flow</li><li>Structured</li><li>Commercial real estate</li><li>Collateral</li><li>Specialty</li></ul>
+    <p>Five lending teams, one workflow. Each team gets the data fields its own work needs.</p>
+  </div>
+
+  <div class="story">
+    <div><h3>The problem</h3><p>400+ shared mailboxes with 200+ owners. Nobody could see who had looked at an email or when. Emails could be deleted, and there was no reliable way to watch a deadline.</p></div>
+    <div><h3>The product decision</h3><p>Five teams, each needing different data. WorkAssist keeps one workflow for all of them and makes the data fields configurable.</p></div>
+    <div><h3>My part</h3><p>I mapped how each team worked, designed the new process, and turned it into workflows, forms and rules. I wrote the user stories, set priorities and saw releases through to adoption.</p></div>
+    <div><h3>The result</h3><p>Faster turnaround and fewer missed deadlines. Every email became a tracked case with a full history, for 3,000+ users.</p></div>
+  </div>
+
+  <div class="demo-intro">
+    <h3>Try it: before and after</h3>
+    <p>Start in the shared mailbox. Go to the next day, delete something, then switch to the automated workflow and try the same.</p>
+  </div>
+  <div class="app" id="app">
+    <div class="app-bar">
+      <div class="seg dark" role="group" aria-label="Choose the old or new way">
+        <button id="modeOld" aria-pressed="true">Before: shared mailbox</button>
+        <button id="modeNew" aria-pressed="false">After: WorkAssist</button>
+      </div>
+      <div class="app-actions">
+        <span id="day"></span>
+        <button class="btn small line-d" id="addMail">New email arrives</button>
+        <button class="btn small line-d" id="nextDay">Next day</button>
+      </div>
+    </div>
+    <p class="app-msg" id="appMsg" role="status"></p>
+    <div id="appBody"></div>
+  </div>
+  <p class="fine">Redrawn from scratch with invented names and data. This is not J.P. Morgan or Microsoft software.</p>
+</section>
+
+<section class="band ai" id="ai">
+  <div class="case-head">
+    <h2>AI does the typing, so I can do the thinking</h2>
+    <p class="big">I connected AI to Jira through the Model Context Protocol (MCP), a standard way to let AI use other tools. It creates the epics, stories and deliverables on the board.</p>
+  </div>
+  <div class="split">
+    <div class="me"><h3>What stays with me</h3><ul><li>Understanding what people really need</li><li>Deciding what matters most, and what to leave out</li><li>Agreeing the scope with business and technology</li></ul></div>
+    <div class="bot"><h3>What I give to AI</h3><ul><li>Turning a requirement into Jira epics and stories</li><li>Setting up deliverables on the board</li><li>Finding faults in my Alteryx data-analysis flows</li></ul></div>
+  </div>
+  <div class="aiapp">
+    <div class="ai-in">
+      <label for="req">Pick a requirement</label>
+      <select id="req"></select>
+      <blockquote id="reqText"></blockquote>
+      <button class="btn blue" id="aiRun">Create the Jira items</button>
+      <p class="fine">A scripted sample that shows the shape of the workflow. No live AI runs on this page.</p>
+    </div>
+    <div class="ai-link" aria-hidden="true"><i></i><span>MCP</span></div>
+    <div class="board" id="board" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="jk" id="jksrlm">
+  <svg class="land" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c6ff"/><stop offset="1" stop-color="#eef0ff"/></linearGradient>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93a5ff"/><stop offset="1" stop-color="#5468ff"/></linearGradient>
+    </defs>
+    <rect width="1440" height="520" fill="url(#sky)"/>
+    <circle cx="1130" cy="120" r="52" fill="#fff"/>
+    <path d="M0 270C90 230 150 130 230 120c70-8 110 90 180 84 80-6 120-150 220-150s150 140 230 150c70 8 120-80 200-74 110 8 150 120 380 140v250H0z" fill="#8d9dff"/>
+    <path d="M630 54c-46 0-80 32-110 68 30-10 44 14 66 8s28-22 48-12 34 24 58 8 34 4 52 2c-34-42-66-74-114-74zM230 120c-26 3-49 16-70 34 22-4 30 10 48 4s30-10 50 6c14 10 26 6 40 8-22-28-42-55-68-52z" fill="#fff"/>
+    <path d="M0 340c140-60 250-70 380-30s230 30 350-10 260-40 390 0 220 30 320 0v220H0z" fill="#3a4dff"/>
+    <path d="M0 400c200-30 420-34 720-20s520 0 720-10v150H0z" fill="url(#lake)"/>
+    <path d="M180 420h260M560 436h180M900 416h300M1010 440h120" stroke="#fff" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+    <g class="boat" fill="#0d1570"><path d="M780 424c30 16 120 16 156 0l-14 22c-30 8-96 8-126 0z"/><path d="M838 420v-28h40v28z"/><path d="M828 394l30-18 30 18z"/></g>
+    <path d="M0 520v-50c120-40 300-50 460-20s250 60 420 70z" fill="#d3ff4a"/>
+    <path d="M1440 520v-70c-130-34-320-20-450 20-60 20-110 40-180 50z" fill="#b6e82a"/>
+    <g fill="#0d1570"><path d="M96 462V360h12v102z"/><path d="M102 260c30 40 34 84 0 120-34-36-30-80 0-120z"/><path d="M156 456v-84h10v84z"/><path d="M161 290c26 34 28 70 0 100-28-30-26-66 0-100z"/><path d="M1346 460V340h12v120z"/><path d="M1352 230c34 46 38 96 0 136-38-40-34-90 0-136z"/></g>
+    <g><path d="M250 460v-44h70v44z" fill="#fff"/><path d="M320 460v-44h34v44z" fill="#d8ddff"/><path d="M240 418l44-32h44l36 32z" fill="#ff3b2f"/><path d="M276 460v-26h18v26z" fill="#0d1570"/></g>
+  </svg>
+  <div class="jk-body">
+    <div>
+      <h2>Rural women's groups, one shared picture</h2>
+      <p class="meta">Jammu &amp; Kashmir State Rural Livelihoods Mission. IT Consultant (Business Analyst), Jul 2017 to Apr 2019.</p>
+      <p>The mission supports rural women through Self-Help Groups. I built a macro-based dashboard for Block Development Officers that put each group's data in one place. It became the baseline for planning support, such as access to bank loans.</p>
+      <p>I also mapped the mission's processes in BPMN, wrote the test strategy, coordinated UAT, and reported progress every week to the State Project Manager and Mission Director.</p>
+    </div>
+    <div class="shg">
+      <label for="shgPick">Self-Help Group</label>
+      <select id="shgPick"></select>
+      <dl id="shgData"></dl>
+      <p class="fine">Invented groups and figures, to show the kind of data the dashboard held.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band race">
+  <div>
+    <h2>2 hours down to 3 seconds</h2>
+    <p class="meta">iGATE, 2012 to 2015. Software Engineer, promoted to Senior. Clients: Royal Bank of Canada and GE Capital.</p>
+    <p>Comparing hundreds of files used to take 2 hours. I built an Excel macro dashboard that did it in 3 seconds. Press the button to feel the difference in real time.</p>
+    <button class="btn blue" id="raceGo">Start both</button>
+  </div>
+  <div class="lanes" id="lanes">
+    <div class="lane"><b>Excel macro</b><div class="track"><i id="laneA" style="width:100%"></i></div><span id="txtA">Done in 3 seconds</span></div>
+    <div class="lane"><b>The old way</b><div class="track"><i id="laneB" style="width:.04%"></i></div><span id="txtB">After those 3 seconds: 0.04% done. 1 hour, 59 minutes and 57 seconds to go</span></div>
+  </div>
+</section>
+
+<section class="band wall" id="skills">
+  <div class="wall-head">
+    <h2>Skills, and where I used them</h2>
+    <div class="seg" id="skillSeg" role="group" aria-label="Light up the skills used in a project"></div>
+  </div>
+  <p class="wall-msg" id="skillMsg" role="status"></p>
+  <div id="skillWall"></div>
+</section>
+
+<section class="band xp" id="experience">
+  <h2>Experience</h2>
+  <div class="jobs">
+    <article>
+      <div class="when"><b>Oct 2022 to present</b><span>4+ years</span></div>
+      <div class="card">
+        <header><span class="logo"><img src="jpmorgan.svg" alt="J.P. Morgan" width="176" height="36"></span><span>Bengaluru, India</span></header>
+        <div class="role">
+          <div>
+            <h3>AVP, Product Development, Securities Services</h3>
+            <p class="proj">US Custody Settlement Transformation. <b>Jul 2025 to present</b></p>
+            <ul>
+              <li>Led 18 migrations of broker checks from the mainframe to the new platform, owning scope, order, risk and go-live readiness.</li>
+              <li>Held STP at pre-migration levels, confirmed by before-and-after testing.</li>
+              <li>Turned decades-old checks into approved keep, redesign or retire decisions, through jointly signed-off BRDs and PRDs.</li>
+              <li>Automated Jira board management with AI through MCP, and data analysis in Alteryx.</li>
+            </ul>
+            <a href="#settlement">See the project</a>
+          </div>
+          <svg class="mini m1" viewBox="0 0 240 150" aria-hidden="true"><rect x="6" y="12" width="98" height="126" rx="12" fill="#0d1570"/><rect x="136" y="12" width="98" height="126" rx="12" fill="#1f35ff"/><g fill="#d3ff4a"><rect x="20" y="28" width="30" height="24" rx="5"/><rect x="60" y="28" width="30" height="24" rx="5"/><rect x="20" y="63" width="30" height="24" rx="5"/><rect x="60" y="63" width="30" height="24" rx="5"/><rect x="20" y="98" width="30" height="24" rx="5"/><rect x="60" y="98" width="30" height="24" rx="5"/></g></svg>
+        </div>
+        <div class="role">
+          <div>
+            <h3>Product Owner, Commercial Banking</h3>
+            <p class="proj">Aurora, workflow automation for loan servicing. <b>Oct 2022 to Jun 2025</b></p>
+            <ul>
+              <li>Brought 400+ shared mailboxes and 200+ owners onto one platform across five lending teams.</li>
+              <li>Delivered WorkAssist, the common workflow used by all five.</li>
+              <li>Shaped Aurora Studio, the low-code layer for designing and configuring workflows.</li>
+              <li>Took features from discovery to production: prioritization, user stories, sprints, validation, releases and adoption.</li>
+            </ul>
+            <a href="#automation">See the project</a>
+          </div>
+          <svg class="mini m2" viewBox="0 0 240 150" aria-hidden="true"><rect x="112" y="12" width="122" height="126" rx="12" fill="#1f35ff"/><g class="rows"><rect x="124" y="26" width="98" height="28" rx="6" fill="#fff"/><rect x="124" y="62" width="98" height="28" rx="6" fill="#fff"/><rect x="124" y="98" width="98" height="28" rx="6" fill="#d3ff4a"/></g><g fill="#fff" stroke="#1f35ff" stroke-width="3"><g class="env"><path d="M10 24h50v32H10z"/><path d="M11 26l24 17 24-17"/></g><g class="env"><path d="M10 60h50v32H10z"/><path d="M11 62l24 17 24-17"/></g><g class="env"><path d="M10 96h50v32H10z"/><path d="M11 98l24 17 24-17"/></g></g></svg>
+        </div>
+      </div>
+    </article>
+    <article>
+      <div class="when"><b>Jul 2017 to Apr 2019</b><span>1.5+ years</span></div>
+      <div class="card">
+        <header><span class="logo word">JKSRLM</span><span>Jammu &amp; Kashmir State Rural Livelihoods Mission</span></header>
+        <div class="role">
+          <div>
+            <h3>IT Consultant (Business Analyst)</h3>
+            <p class="proj">Digital tools for a Government of India livelihoods mission</p>
+            <ul>
+              <li>Built the Self-Help Group dashboard for Block Development Officers.</li>
+              <li>Tested the application built by the National Informatics Centre and fed findings back to the team.</li>
+              <li>Ran daily scrums and gave state leadership a weekly view of the mission's projects.</li>
+            </ul>
+            <a href="#jksrlm">See the project</a>
+          </div>
+          <svg class="mini m3" viewBox="0 0 240 150" aria-hidden="true"><path d="M0 150v-22c60-22 170-24 240 0v22z" fill="#b6e82a"/><g fill="#1f35ff"><rect x="34" y="78" width="28" height="46"/><rect x="74" y="56" width="28" height="62"/><rect x="114" y="66" width="28" height="52"/><rect x="154" y="34" width="28" height="86"/></g><circle cx="212" cy="30" r="15" fill="#8d9dff"/></svg>
+        </div>
+      </div>
+    </article>
+    <article>
+      <div class="when"><b>Feb 2012 to Aug 2015</b><span>3.5 years</span></div>
+      <div class="card">
+        <header><span class="logo word">iGATE</span><span>Bengaluru, India</span></header>
+        <div class="role">
+          <div>
+            <h3>Senior Software Engineer</h3>
+            <p class="proj">Promoted from Software Engineer. Clients: <b>Royal Bank of Canada, GE Capital</b></p>
+            <ul>
+              <li>Led development for Royal Bank of Canada, extracting and transforming account data with UNIX scripts and test-driven development.</li>
+              <li>Owned GE Capital's client onboarding to Factorlink, a factoring platform, from process mapping to business sign-off.</li>
+              <li>Cut file comparison from 2 hours to 3 seconds with an Excel macro dashboard.</li>
+            </ul>
+          </div>
+          <svg class="mini m4" viewBox="0 0 240 150" aria-hidden="true"><g fill="#fff" stroke="#1f35ff" stroke-width="3"><rect x="26" y="14" width="82" height="122" rx="8"/><rect x="132" y="14" width="82" height="122" rx="8"/></g><path d="M40 36h54M40 56h40M40 76h54M40 96h46M40 116h54M146 36h54M146 56h40M146 76h54M146 96h46M146 116h54" stroke="#8d9dff" stroke-width="6" stroke-linecap="round"/><rect class="scan" x="14" y="22" width="212" height="8" rx="4" fill="#ff3b2f"/></svg>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="mid">Education and certification</h3>
+  <ul class="edu">
+    <li><b>PSPO I</b>Professional Scrum Product Owner, Scrum.org</li>
+    <li><b>M.Tech</b>Embedded Systems, Amrita School of Engineering, Bengaluru</li>
+    <li><b>PG Diploma</b>Embedded System Design, Ministry of Communications</li>
+    <li><b>B.Tech</b>Electronics and Communication, Maharishi Dayanand University, Rohtak</li>
+  </ul>
+</section>
+
+<section class="band mist" id="match">
+  <div class="case-head">
+    <h2>Am I right for your role? Check here</h2>
+    <p class="big">This is for recruiters, HR and hiring managers. Give it the job description you are hiring for, and it shows which of your requirements I have experience in, with an example of each.</p>
+  </div>
+  <ol class="how"><li>Copy your job description</li><li>Paste it in the box below</li><li>See where my experience fits</li></ol>
+  <div class="matcher">
+    <div>
+      <label for="jd">Paste your job description here</label>
+      <textarea id="jd" rows="13"></textarea>
+      <p class="actions"><button class="btn blue" id="jdGo">Check the fit</button><button class="btn line-d" id="jdClear">Clear and paste mine</button></p>
+      <p class="fine">It runs only in your browser. Nothing you paste is sent or saved.</p>
+    </div>
+    <div id="jdOut" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let's talk product.</h2>
+  <div class="ways">
+    <a href="mailto:sanna.esd@gmail.com"><span>Email</span><b>sanna.esd@gmail.com</b></a>
+    <a href="tel:+917889600611"><span>Phone</span><b>+91 78896 00611</b></a>
+    <a href="https://www.linkedin.com/in/sanna-s-4a5a70248" target="_blank" rel="noopener"><span>LinkedIn</span><b>Sanna Syed</b></a>
+  </div>
+  <p class="actions">
+    <a class="btn ink" href="Sanna_Syed_Resume.pdf" target="_blank" rel="noopener">Résumé, 2 pages</a>
+    <a class="btn line-d" href="Sanna_Syed_Resume_1_Page.pdf" target="_blank" rel="noopener">Résumé, 1 page</a>
+    <button class="btn line-d" id="copyMail">Copy email</button>
+  </p>
+  <p>Bengaluru, India</p>
+</section>
+</main>
+
+<footer>
+  <span>Sanna Syed, 2026</span>
+  <span>A personal site. Product screens are redrawn with invented data. The J.P. Morgan logo belongs to its owner and only shows where I have worked.</span>
+  <a href="#top">Back to top</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

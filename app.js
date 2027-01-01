@@ -6,7 +6,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Opening picture: needs become products ---------- */
 {
   const cv = $('flow'), cx = cv.getContext('2d');
-  const INK = '#1f35ff', C = ['#ffffff', '#d3ff4a', '#9aa6ff', '#ff3b2f'];
+  const INK = '#22364d', C = ['#ffffff', '#dcc9ae', '#8b9bab', '#a9523e'];
   // Each product is a set of blocks [x, y, w, h, colour] in a 100 x 62 space
   const five = [0, 1, 2, 3, 4], bars = [10, 16, 13, 22, 18, 27, 31, 24];
   const P = [
@@ -70,7 +70,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
     cx.globalAlpha = on; cx.strokeStyle = '#fff'; cx.lineWidth = 2.5; cx.fillStyle = '#ffffff1a';
     const f = p.phone ? [35.5, 1, 29, 60] : [1, 1, 98, 60];
     cx.beginPath(); cx.roundRect(ox + f[0] * sc, oy + f[1] * sc, f[2] * sc, f[3] * sc, (p.phone ? 4 : 2) * sc); cx.fill(); cx.stroke();
-    cx.globalAlpha = 1; cx.fillStyle = '#d3ff4a'; cx.fillRect(gate - 2, 0, 4, H);
+    cx.globalAlpha = 1; cx.fillStyle = '#dcc9ae'; cx.fillRect(gate - 2, 0, 4, H);
     for (const b of loose) { cx.save(); cx.translate(b.x, b.y); cx.rotate(b.a); cx.scale(b.z, b.z); cx.globalAlpha = .5 + (b.z - .8); icon(b.k, S); cx.restore(); }
     work.forEach((b, i) => {
       const t = p.b[i], d = i / p.b.length;
